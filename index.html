@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projeto demonstrativo de um site de odontologia.">
+    <title>Alva Odontologia | Cuidado que transforma sorrisos</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <meta name="robots" content="noindex">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container navigation">
+            <a href="#inicio" class="logo">
+                ALVA
+                <span>ODONTOLOGIA</span>
+            </a>
+
+            <button class="menu-toggle"
+        type="button"
+        aria-controls="menu-principal"
+        aria-expanded="false">
+    ☰ Menu
+</button>
+
+<nav id="menu-principal" aria-label="Menu principal">
+                <ul class="nav-links">
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <h1>Cuidado que transforma sorrisos.</h1>
+                    <p>Odontologia com atenção a cada detalhe,
+                        em um ambiente acolhedor e confortável.</p>
+                    <a href="#contato" class="btn">
+                        Simule seu agendamento
+                    </a>
+                </div>
+                <div class="hero-image">
+                    <img src="assets/images/hero-clinica.png"
+                        alt="Imagem ilustrativa de uma dentista em uma clínica odontológica">
+                </div>
+            </div>
+        </section>
+
+        
+<section id="sobre" class="about">
+    <div class="container about-content">
+
+        <figure class="about-image">
+            <img src="assets/images/clinica-interior.png"
+                 alt="Imagem ilustrativa de um consultório odontológico moderno"
+                 loading="lazy">
+            <figcaption>Ambiente conceitual ilustrado por IA.</figcaption>
+        </figure>
+
+        <div class="about-text">
+            <h2>Uma experiência de cuidado diferente.</h2>
+
+            <p>A proposta da Alva é unir um ambiente
+            acolhedor, uma comunicação clara e atenção
+            individual em cada etapa do cuidado.</p>
+
+            <p>Um conceito de clínica pensado para tornar
+            a experiência odontológica mais confortável.</p>
+
+            <a href="#servicos" class="text-link">
+                Conheça nossos serviços →
+            </a>
+        </div>
+
+    </div>
+</section>
+
+
+        <section id="servicos" class="services">
+            <div class="container">
+                <h2>Nossos serviços</h2>
+
+                <div class="services-grid">
+                    <article class="service-card">
+                        <h3>Prevenção</h3>
+                        <p>Acompanhamento da saúde bucal.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <h3>Ortodontia</h3>
+                        <p>Avaliação e alinhamento dentário.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <h3>Estética dental</h3>
+                        <p>Cuidado com a aparência do sorriso.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        
+<section id="contato" class="contact">
+    <div class="container">
+        <h2>Vamos conversar?</h2>
+        <p>Experimente uma simulação de agendamento.</p>
+
+        <form id="demo-form" class="contact-form">
+
+            <label for="servico">Selecione o serviço</label>
+
+            <select id="servico" required>
+                <option value="">Escolha um serviço</option>
+                <option value="Prevenção">Prevenção</option>
+                <option value="Ortodontia">Ortodontia</option>
+                <option value="Estética dental">Estética dental</option>
+            </select>
+
+            <button type="submit" class="contact-btn">
+                Simular agendamento
+            </button>
+
+            <p id="form-result" aria-live="polite"></p>
+
+        </form>
+
+        <p>Projeto demonstrativo de uma clínica fictícia.
+        Nenhum agendamento real será realizado.</p>
+    </div>
+</section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Alva Odontologia — Projeto demonstrativo.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
